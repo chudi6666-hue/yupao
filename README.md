@@ -1,4 +1,4 @@
-# 鱼泡直聘 自动投递助手（油猴脚本）
+<img width="820" height="1031" alt="赞助" src="https://github.com/user-attachments/assets/5face048-c751-416f-83e0-d5017a7951ce" /><img width="1080" height="1105" alt="联系作者" src="https://github.com/user-attachments/assets/b18a622c-4eba-4475-b1ee-83d024981ea5" /># 鱼泡直聘 自动投递助手（油猴脚本）
 <img width="497" height="764" alt="ScreenShot_2026-12-08_163053_871" src="https://github.com/user-attachments/assets/6ddcd303-de36-4c26-b3c4-191babbf13d0" />
 
 在鱼泡直聘网页版 （www.yupao.com） 批量投递简历的 Tampermonkey 用户脚本。基于 muyuniao 的《Boss/猎聘/智联/前程无忧 自动投递助手》二次开发，在原脚本的多平台适配器框架上新增鱼泡直聘平台支持。
@@ -33,7 +33,7 @@
 
 | 版本 | 变更 |
 | --- | --- |
-| 0.2.19 | 面板去掉「仅在线招聘者」， |
+| 0.2.19 | 面板去掉「仅在线招聘者」，鱼泡暂不支持 |
 | 0.2.18 | 筛选改为「或」语义：包含两组任一命中即投，排除两组任一命中即跳过 |
 | 0.2.17 | 适配鱼泡 ant-design 成功弹窗；12 秒无响应自动转「免费聊」；连续卡死停机 |
 | 0.2.16 及更早 | 鱼泡适配器初版、分栏页内投递、聊天抽屉开关 |
@@ -46,3 +46,7 @@
 
 - 原始脚本作者：[muyuniao] (https://greasyfork.org/)
 - 鱼泡适配与后续迭代：本项目维护者 
+<img width="820" height="1031" alt="赞助" src="https://github.com/user-attachments/assets/e8dbf3e5-cda2-4c85-892f-fd9cdad0b6c2" />
+
+<img width="1080" height="1105" alt="联系作者" src="https://github.com/user-attachments/assets/822d27c7-4448-49d1-9ba3-c37f110f42c2" />
+
