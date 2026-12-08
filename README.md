@@ -1,5 +1,5 @@
 # 鱼泡直聘 自动投递助手（油猴脚本）
-![Uploading ScreenShot_2026-12-08_163053_871.png…]()
+<img width="497" height="764" alt="ScreenShot_2026-12-08_163053_871" src="https://github.com/user-attachments/assets/6ddcd303-de36-4c26-b3c4-191babbf13d0" />
 
 在鱼泡直聘网页版 （www.yupao.com） 批量投递简历的 Tampermonkey 用户脚本。基于 muyuniao 的《Boss/猎聘/智联/前程无忧 自动投递助手》二次开发，在原脚本的多平台适配器框架上新增鱼泡直聘平台支持。
 
