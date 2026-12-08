@@ -1,4 +1,5 @@
 在鱼泡直聘网页版 （www.yupao.com） 批量投递简历的 Tampermonkey 用户脚本。基于 muyuniao 的《Boss/猎聘/智联/前程无忧 自动投递助手》二次开发，在原脚本的多平台适配器框架上新增鱼泡直聘平台支持。
+<img width="497" height="764" alt="ScreenShot_2026-12-08_163053_871" src="https://github.com/user-attachments/assets/5f32a293-1ded-48d3-b508-06200351ea23" />
 
 ## 功能
 
