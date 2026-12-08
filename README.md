@@ -20,6 +20,7 @@
 4. 在面板里填好四组筛选标签与月薪区间，点「开始」
 
 ## 使用说明!
+<img width="2553" height="1273" alt="自动投递助手" src="https://github.com/user-attachments/assets/d67bd9c8-ac0e-46f3-8097-2959add26424" />
 
 
 - 只在**列表页**运行，详情页不投递
@@ -42,5 +43,5 @@
 
 ## 致谢
 
-- 原始脚本作者：[muyuniao] (https://greasyfork.org/)（Boss/猎聘/智联/前程无忧 自动投递助手）
+- 原始脚本作者：[muyuniao] (https://greasyfork.org/)
 - 鱼泡适配与后续迭代：本项目维护者 
