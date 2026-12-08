@@ -1,6 +1,3 @@
-<img width="820" height="1031" alt="赞助" src="https://github.com/user-attachments/assets/5face048-c751-416f-83e0-d5017a7951ce" /><img width="1080" height="1105" alt="联系作者" src="https://github.com/user-attachments/assets/b18a622c-4eba-4475-b1ee-83d024981ea5" /># 鱼泡直聘 自动投递助手（油猴脚本）
-<img width="497" height="764" alt="ScreenShot_2026-12-08_163053_871" src="https://github.com/user-attachments/assets/6ddcd303-de36-4c26-b3c4-191babbf13d0" />
-
 在鱼泡直聘网页版 （www.yupao.com） 批量投递简历的 Tampermonkey 用户脚本。基于 muyuniao 的《Boss/猎聘/智联/前程无忧 自动投递助手》二次开发，在原脚本的多平台适配器框架上新增鱼泡直聘平台支持。
 
 ## 功能
