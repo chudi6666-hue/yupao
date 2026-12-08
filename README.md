@@ -14,7 +14,7 @@
 ## 安装
 
 1. 浏览器安装 [Tampermonkey](https://www.tampermonkey.net/) 扩展
-2. 直接安装 [直达](https://greasyfork.org/zh-CN/scripts/609733-boss-%E7%8C%8E%E8%81%98-%E6%99%BA%E8%81%94-%E5%89%8D%E7%A8%8B%E6%97%A0%E5%BF%A7-%E9%B1%BC%E6%B3%A1-%E8%87%AA%E5%8A%A8%E6%8A%95%E9%80%92%E5%8A%A9%E6%89%8B) 脚本
+2. 直接安装 [点击直达](https://greasyfork.org/zh-CN/scripts/609733-boss-%E7%8C%8E%E8%81%98-%E6%99%BA%E8%81%94-%E5%89%8D%E7%A8%8B%E6%97%A0%E5%BF%A7-%E9%B1%BC%E6%B3%A1-%E8%87%AA%E5%8A%A8%E6%8A%95%E9%80%92%E5%8A%A9%E6%89%8B) 脚本
 3. 打开本仓库的 `Boss-猎聘-智联-前程无忧-鱼泡 自动投递助手-0.2.19.user.js`，点 Raw，Tampermonkey 会弹出安装页
 4. 打开鱼泡列表页（如 `https://www.yupao.com/zhaogong/a76_rmgz/`），右下角出现面板即为加载成功
 5. 在面板里填好四组筛选标签与月薪区间，点「开始」
